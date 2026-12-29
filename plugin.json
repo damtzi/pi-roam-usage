@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "damitzi.usage",
+	"version": "0.1.0",
+	"title": "Usage",
+	"description": "How much of your Claude and ChatGPT plans' limits is used and when they reset, below the message box and in your settings."
+}

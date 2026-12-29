@@ -1,0 +1,71 @@
+/* As Pi's own figures beside it (its context, cache and cost), whose look no contract offers. */
+.figure {
+	position: relative;
+	display: inline-flex;
+	flex: none;
+	/* On the line of Pi's figures: the words' baseline, the mark beside them in the middle. */
+	align-items: baseline;
+	gap: var(--semantic-dimension-space-gap-small);
+	padding: var(--semantic-dimension-space-control-padding-block-small)
+		var(--semantic-dimension-space-control-padding-inline-small);
+	border: 0;
+	border-radius: var(--semantic-dimension-radius-small);
+	background: transparent;
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-tertiary);
+	letter-spacing: var(--semantic-typography-ui-tertiary-letter-spacing);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+/* Out of the baseline's way: an svg would lend its foot. */
+.figure > svg {
+	align-self: center;
+}
+
+@media (hover: hover) {
+	.figure:hover {
+		background: var(--semantic-color-background-fill-ghost-neutral-hover);
+	}
+}
+
+.figure[data-popup-open] {
+	background: var(--semantic-color-background-fill-ghost-neutral-active);
+}
+
+.figure:focus-visible {
+	outline: var(--semantic-dimension-border-width-focus-halo) solid var(--semantic-color-focus-halo);
+}
+
+.figure > [data-near="warning"] {
+	color: var(--semantic-color-text-warning);
+}
+
+.figure > [data-near="negative"] {
+	color: var(--semantic-color-text-negative);
+}
+
+/* Pi puts a plugin's part first in the row below the box: this one stands after Pi's figures. */
+[data-composer-footer] .figure {
+	order: 1;
+}
+
+.head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-block-end: var(--semantic-dimension-space-gap-small);
+}
+
+.title {
+	display: flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-small);
+}
+
+.foot {
+	margin-block-start: var(--semantic-dimension-space-gap-medium);
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-tertiary);
+}
